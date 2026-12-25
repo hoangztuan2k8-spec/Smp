@@ -1,0 +1,5 @@
+# SMP_p 0.1.0
+fishing-event:
+  active: false
+
+# Balances, daily claims and fish counts are saved automatically below.

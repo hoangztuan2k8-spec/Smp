@@ -1,0 +1,34 @@
+name: SMP_p
+version: 0.1.0
+main: vn.smpp.SMPp
+api-version: '26.1'
+author: SMP_p Team
+description: Survival economy, GUI shop, daily rewards and fishing events.
+softdepend: [AuthMe]
+commands:
+  smp:
+    description: Open the SMP_p main menu.
+    usage: /smp
+  balance:
+    aliases: [bal]
+    description: Show your SMP_p balance.
+    usage: /balance
+  pay:
+    description: Send SMP_p money to another player.
+    usage: /pay <player> <amount>
+  daily:
+    description: Claim your daily reward.
+    usage: /daily
+  shop:
+    description: Open the SMP_p shop.
+    usage: /shop
+  sell:
+    description: Sell event fish in your inventory.
+    usage: /sell
+  fishing:
+    description: View fishing event information.
+    usage: /fishing
+permissions:
+  smpp.admin:
+    description: Manage SMP_p fishing events.
+    default: op
